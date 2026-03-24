@@ -83,7 +83,7 @@ python retrieval.py
 Start the Streamlit app:
 
 ```
-streamlit run chatbot_rag.py
+streamlit run app.py
 ```
 
 Open your browser to the provided URL and start chatting!
@@ -114,7 +114,7 @@ Open your browser to the provided URL and start chatting!
 ## Troubleshooting
 
 - Ensure your Pinecone API key is correct and has sufficient credits
-- Check that the model file path matches the one in `chatbot_rag.py`
+- Check that the model file path matches the one in `app.py`
 - Verify that documents are in PDF format in the `documents/` folder
 - Make sure the virtual environment is activated before running scripts
 
