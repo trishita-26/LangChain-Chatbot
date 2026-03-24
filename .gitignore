@@ -1,0 +1,37 @@
+# Virtual environments
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large model/data files
+models/
+documents/
+data/
+datasets/
+
+# ML / embeddings / binaries
+*.pkl
+*.joblib
+*.bin
+*.h5
+*.pt
+
+# Databases
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build / env folders (Windows)
+Lib/
+Scripts/
+Include/
+share/
